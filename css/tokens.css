@@ -1,0 +1,38 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.125rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.5rem, 4vw + 0.75rem, 4.25rem); --text-display: clamp(3.5rem, 11vw, 10rem);
+  --text-section: clamp(2.5rem, 3.2vw + 1rem, 4.5rem); --text-title: clamp(1.5rem, 1vw + 1rem, 2rem); --text-lead: clamp(1.25rem, 0.4vw + 1.1rem, 1.5rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* Pong Sade: DESIGN.md roles, recoloured from the logo */
+  --color-paper: oklch(98.1% 0.029 94);      /* warm cream, DESIGN.md #FFF9E3 */
+  --color-paper-2: oklch(94.2% 0.044 94);
+  --color-paper-3: oklch(89.5% 0.056 93);
+  --color-ink: oklch(24% 0.008 60);          /* the logo's black, warmed */
+  --color-ink-2: oklch(38.7% 0.016 71);
+  --color-muted: oklch(50.1% 0.021 73);
+  --color-rule: oklch(86% 0.04 90);
+  --color-accent: oklch(94.1% 0.2 106);      /* the logo's yellow: the primary action, on charcoal only */
+  --color-accent-ink: oklch(24% 0.008 60);
+  --color-accent-2: oklch(90% 0.19 106);
+  --color-seal: oklch(65.6% 0.193 38);       /* the logo's orange: marks and the focus ring */
+  --color-focus: oklch(65.6% 0.193 38);
+  --color-field: oklch(24% 0.008 60);        /* dark bands */
+  --color-field-2: oklch(30% 0.01 60);
+  --color-on-field: oklch(97% 0.025 94);
+  --color-on-field-2: oklch(82% 0.03 90);
+  --color-on-field-rule: oklch(40% 0.012 70);
+  --color-scrim: oklch(18% 0.01 60);
+
+  --font-display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", ui-sans-serif, sans-serif;
+  --font-body: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-body);
+  --display-weight: 800;
+  --radius-sm: 8px; --radius-md: 12px; --radius-card: 16px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.01em;
+}

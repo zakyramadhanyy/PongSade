@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pong Sade Kalideres: rumah makan khas Indonesia</title>
+  <meta name="description" content="Pong Sade, rumah makan khas Indonesia di Jalan Tampak Siring, Kalideres, Jakarta Barat. Nasi tempong, mie ayam Wonogiri, nasi kuning Banjar, nasi ayam Bali sambal embe.">
+  <link rel="icon" href="logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap">
+  <link rel="preload" as="image" href="assets/img/contoh/nasi-tempong-cobek-1200.jpg" imagesrcset="assets/img/contoh/nasi-tempong-cobek-1200.jpg 1200w, assets/img/contoh/nasi-tempong-cobek-2400.jpg 2400w" imagesizes="(min-width: 60rem) 46vw, 92vw">
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+/* Hallmark · shape: Restaurant storefront · genre: editorial · theme: custom (DESIGN.md locked: Plus Jakarta Sans, cream and dark bands, brand-primary taken from the logo's black) · job: visit
+ * paper: #F7F0DE · accent: #E8552A · display: Plus Jakarta Sans 800 · body: Plus Jakarta Sans 400 · hero: split, the dish inside the logo's bowl with the bird perched above · nav: sticky charcoal bar, four links and one action · footer: charcoal mast · signature: a nasi tempong plate cut into the Pong Sade bowl, the orange head and yellow beak sitting on its rim
+ * axes: light-and-dark bands/sans/chromatic-orange · posture: full palette (charcoal field, cream paper, orange action, yellow highlight) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S3 R4 V4 · weakest: S, every food photograph is a labelled Commons example of the same dish type until Pong Sade's own photos replace it */
+
+:root {
+  /* DESIGN.md palette, brand-primary mapped to the logo's black */
+  --brand-primary: #1F1C19;
+  --brand-primary-soft: #2C2824;
+  --brand-primary-line: #48423B;
+  --surface-cream: #F7F0DE;
+  --surface-white: #FFFCF4;
+  --accent-gold: #FFE41C;        /* the logo's yellow: highlights and badges */
+  --accent-tomato: #E8552A;      /* the logo's orange: the primary action */
+  --accent-tomato-hover: #F26A40;
+  --accent-tomato-ink: #A8391A;  /* orange for small text on cream */
+  --text-primary: #1F1C19;
+  --text-secondary: #5F594F;
+  --text-inverse: #FFF9EA;
+  --text-inverse-2: #D9D0BE;
+  --border-soft: #E6DDC8;
+  --scrim: rgba(31, 28, 25, 0.78);
+  --photo-edge: rgba(255, 249, 234, 0.1);
+  --focus: #1F1C19;
+
+  --font: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-sm: 0.875rem; --text-base: 1rem; --text-md: 1.0625rem; --text-lg: 1.25rem;
+  --text-title: clamp(1.25rem, 0.6vw + 1.05rem, 1.5rem);
+  --text-section: clamp(2rem, 2.6vw + 1.1rem, 3.5rem);
+  --text-display: clamp(2.75rem, 5vw + 0.6rem, 5.25rem);
+
+  --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
+  --section: clamp(72px, 8vw, 128px);
+  --container: 1280px; --gutter: clamp(16px, 4vw, 56px); --gap: clamp(16px, 2vw, 28px);
+  --radius-img: 16px; --radius-card: 24px; --radius-pill: 999px;
+  --nav-h: 72px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 160ms; --dur: 320ms; --dur-reveal: 560ms;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 72px); }
+body { margin: 0; background: var(--surface-cream); color: var(--text-primary); font-family: var(--font); font-size: var(--text-md); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+svg { display: block; }
+a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a, button { cursor: pointer; }
+button { font: inherit; }
+p, ul, ol, dl, dd, figure { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, h2, h3 { margin: 0; font-family: var(--font); font-weight: 800; letter-spacing: -0.02em; line-height: 1.08; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h2 { font-size: var(--text-section); max-width: 18ch; }
+h3 { font-size: var(--text-title); font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; }
+p { text-wrap: pretty; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.dark { --focus: var(--accent-gold); background: var(--brand-primary); color: var(--text-inverse); }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: var(--space-md); top: -80px; z-index: 50; padding: var(--space-xs) var(--space-md); border-radius: var(--radius-pill); background: var(--accent-gold); color: var(--brand-primary); font-weight: 700; }
+.skip:focus-visible { top: var(--space-md); }
+
+.label { display: block; margin-bottom: var(--space-sm); color: var(--accent-tomato-ink); font-size: var(--text-sm); font-weight: 700; }
+.dark .label { color: var(--accent-gold); }
+.lead { font-size: var(--text-lg); line-height: 1.55; max-width: 46ch; color: var(--text-secondary); }
+.dark .lead { color: var(--text-inverse-2); }
+.head { display: grid; gap: var(--space-md); margin-bottom: clamp(32px, 4vw, 56px); }
+.head--split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: end; gap: var(--gap); }
+
+/* ---------- controls ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border: 2px solid var(--accent-tomato); border-radius: var(--radius-pill); background: var(--accent-tomato); color: var(--brand-primary); font-weight: 700; font-size: var(--text-base); text-decoration: none; white-space: nowrap; transition: background-color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease); }
+.btn:hover { background: var(--accent-tomato-hover); border-color: var(--accent-tomato-hover); }
+.btn:active { transform: translateY(1px); }
+.btn--ghost { background: transparent; border-color: currentColor; color: inherit; }
+.btn--ghost:hover { background: var(--text-inverse); border-color: var(--text-inverse); color: var(--brand-primary); }
+.btn--dark { background: var(--brand-primary); border-color: var(--brand-primary); color: var(--text-inverse); }
+.btn--dark:hover { background: var(--brand-primary-soft); border-color: var(--brand-primary-soft); }
+.link { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--accent-tomato); transition: text-decoration-color var(--dur-fast) var(--ease); }
+.link:hover { text-decoration-color: currentColor; }
+
+/* ---------- photo frames ---------- */
+.ph { position: relative; overflow: hidden; border-radius: var(--radius-img); background: var(--border-soft); }
+.dark .ph { background: var(--brand-primary-soft); }
+.ph > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform var(--dur) var(--ease); }
+
+/* ---------- nav ---------- */
+.nav { position: sticky; top: 0; z-index: 40; background: var(--brand-primary); color: var(--text-inverse); --focus: var(--accent-gold); transition: box-shadow var(--dur) var(--ease); }
+.nav.is-scrolled { box-shadow: 0 1px 0 var(--brand-primary-line); }
+.nav__inner { display: flex; align-items: center; gap: var(--space-lg); min-height: var(--nav-h); }
+.brand { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; font-weight: 800; font-size: 1.1875rem; letter-spacing: -0.01em; }
+.brand__mark { width: 40px; height: 32px; }
+.mark-bowl { fill: var(--text-inverse); }
+.mark-head { fill: var(--accent-tomato); }
+.mark-beak { fill: var(--accent-gold); }
+.mark-eye { fill: var(--text-inverse); }
+.nav__links { display: flex; align-items: center; gap: var(--space-xs); margin-left: auto; }
+.nav__links a:not(.btn) { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: var(--radius-pill); color: var(--text-inverse-2); font-weight: 400; font-size: var(--text-base); text-decoration: none; transition: color var(--dur-fast) var(--ease), background-color var(--dur-fast) var(--ease); }
+.nav__links a:not(.btn):hover { color: var(--text-inverse); background: var(--brand-primary-soft); }
+.nav__links .btn { margin-left: var(--space-xs); min-height: 44px; padding: 0 22px; }
+.nav__toggle { display: none; margin-left: auto; white-space: nowrap; min-height: 44px; padding: 0 18px; border: 2px solid var(--brand-primary-line); border-radius: var(--radius-pill); background: transparent; color: var(--text-inverse); font-weight: 700; font-size: var(--text-base); transition: border-color var(--dur-fast) var(--ease); }
+.nav__toggle:hover { border-color: var(--text-inverse-2); }
+.nav__toggle[aria-expanded="true"] { border-color: var(--accent-gold); }
+
+/* ---------- hero ---------- */
+.hero { display: grid; align-items: center; min-height: min(calc(100svh - var(--nav-h)), 920px); padding-block: var(--space-xl) var(--space-2xl); }
+.hero > .container { width: 100%; }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: center; gap: clamp(32px, 5vw, 80px); }
+.hero h1 { font-size: var(--text-display); line-height: 1; letter-spacing: -0.035em; max-width: 11ch; }
+.hero__lead { margin-top: var(--space-lg); font-size: var(--text-lg); line-height: 1.55; max-width: 34ch; color: var(--text-inverse-2); }
+.hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-top: var(--space-xl); }
+.hero__art { position: relative; }
+.hero__bird { width: 50%; height: auto; margin-left: auto; margin-right: -2%; margin-bottom: 4%; overflow: visible; }
+.hero__bowl { aspect-ratio: 4 / 3; border-radius: 28px 28px 50% 50% / 28px 28px 56% 56%; }
+.hero__bowl > img { object-position: 50% 58%; }
+.hero__bowl 
+/* ---------- highlights ---------- */
+.highs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
+.high { padding: var(--space-xl) var(--space-lg); border: 1px solid var(--border-soft); border-radius: var(--radius-card); background: var(--surface-white); }
+.high__glyph { width: 56px; height: 40px; margin-bottom: var(--space-lg); }
+.high h3 { margin-bottom: var(--space-xs); }
+.high p { color: var(--text-secondary); }
+.glyph-ink { fill: var(--brand-primary); }
+.glyph-orange { fill: var(--accent-tomato); }
+.glyph-gold { fill: var(--accent-gold); }
+
+/* ---------- signature ---------- */
+.sig { background: var(--surface-white); }
+.sig__grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: auto auto; gap: var(--gap); }
+.dish { display: flex; flex-direction: column; border: 1px solid var(--border-soft); border-radius: var(--radius-card); background: var(--surface-white); overflow: hidden; }
+.dish .ph { border-radius: 0; aspect-ratio: 4 / 3; }
+.dish:hover .ph > img { transform: scale(1.04); }
+.dish__body { display: grid; gap: var(--space-xs); padding: var(--space-lg); }
+.dish__meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-xs); }
+.dish__meta .label { margin: 0; }
+.badge { display: inline-flex; align-items: center; padding: 2px 10px; border-radius: var(--radius-pill); background: var(--accent-gold); color: var(--brand-primary); font-size: 0.8125rem; font-weight: 700; line-height: 1.6; }
+.dish p { color: var(--text-secondary); font-size: var(--text-base); }
+.dish--lead { grid-row: span 2; }
+.dish--lead .ph { aspect-ratio: auto; flex: 1 1 auto; min-height: 320px; }
+.dish--lead h3 { font-size: clamp(1.5rem, 1.2vw + 1.1rem, 2.125rem); }
+.dish--wide { grid-column: span 2; flex-direction: row; }
+.dish--wide .ph { aspect-ratio: auto; flex: 0 0 52%; min-height: 220px; }
+.dish--wide .dish__body { align-content: center; }
+
+/* ---------- full menu: four tabs, every dish with its photo ---------- */
+.tabs__anchor { display: block; height: 0; }
+.tabs { position: sticky; top: var(--nav-h); z-index: 20; margin-bottom: var(--space-xl); padding-block: var(--space-sm); background: var(--brand-primary); }
+.tabs__list { display: flex; gap: var(--space-xs); overflow-x: auto; scrollbar-width: none; padding-block: 2px; }
+.tabs__list::-webkit-scrollbar { display: none; }
+.tab { flex: none; display: inline-flex; align-items: center; gap: var(--space-sm); min-height: 56px; padding: var(--space-2xs) var(--space-lg) var(--space-2xs) var(--space-2xs); border: 1px solid var(--brand-primary-line); border-radius: var(--radius-pill); color: var(--text-inverse-2); font-weight: 700; font-size: var(--text-base); text-decoration: none; white-space: nowrap; transition: background-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease); }
+.tab:hover { color: var(--text-inverse); border-color: var(--text-inverse-2); }
+.tab:active { transform: translateY(1px); }
+.tab[aria-selected="true"] { background: var(--accent-gold); border-color: var(--accent-gold); color: var(--brand-primary); }
+.tab img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; }
+.tab .count { font-weight: 400; font-variant-numeric: tabular-nums; opacity: 0.75; }
+
+.panel + .panel { margin-top: var(--space-3xl); }
+.is-tabbed .panel { margin-top: 0; }
+.is-tabbed .panel:not([hidden]) { animation: panel-in var(--dur) var(--ease); }
+@keyframes panel-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.panel:focus-visible { outline-offset: 12px; border-radius: var(--radius-card); }
+
+.mgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-flow: row dense; gap: var(--space-xl) var(--gap); }
+.mcard { display: flex; flex-direction: column; gap: var(--space-sm); min-width: 0; }
+.mcard__ph { aspect-ratio: 1 / 1; border-radius: 20px; }
+.mcard__ph::after { content: ""; position: absolute; inset: 0; z-index: 2; border-radius: inherit; box-shadow: inset 0 0 0 1px var(--photo-edge); pointer-events: none; }
+.mcard__ph > img { transition-duration: 600ms; }
+.mcard:hover .mcard__ph > img { transform: scale(1.05); }
+.mcard__badge { position: absolute; top: var(--space-sm); right: var(--space-sm); z-index: 3; }
+.mcard__name { font-size: var(--text-md); font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; }
+
+/* The first card grows so no row is left half empty: 13 = one 2x2 + 12, 7 = one wide + 6. */
+.panel[data-n="13"] .is-lead { grid-column: span 2; grid-row: span 2; }
+.panel[data-n="7"] .is-lead { grid-column: span 2; }
+.panel[data-n="13"] .is-lead .mcard__ph, .panel[data-n="7"] .is-lead .mcard__ph { aspect-ratio: auto; flex: 1 1 auto; min-height: 180px; }
+.panel[data-n="13"] .is-lead .mcard__name { font-size: var(--text-title); }
+
+/* ---------- story ---------- */
+.story__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: var(--space-2xl); }
+.story .ph { aspect-ratio: 1 / 1; border-radius: var(--radius-card); }
+.story__text { display: grid; gap: var(--space-lg); }
+.story__text p { max-width: 48ch; }
+.regions { display: grid; gap: var(--space-xs); }
+.regions li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-2xs) var(--space-md); padding: var(--space-md) var(--space-lg); border-radius: var(--radius-img); background: var(--surface-white); border: 1px solid var(--border-soft); }
+.regions strong { font-size: var(--text-lg); font-weight: 800; letter-spacing: -0.01em; }
+.regions span { color: var(--text-secondary); font-size: var(--text-sm); }
+
+/* ---------- visit ---------- */
+.visit { background: var(--surface-white); }
+.visit__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+.visit__rows { border-top: 2px solid var(--text-primary); }
+.visit__rows > div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: var(--space-md); padding-block: var(--space-lg); border-bottom: 1px solid var(--border-soft); }
+.visit__rows dt { color: var(--text-secondary); font-size: var(--text-base); font-weight: 400; }
+.visit__rows dd { display: grid; gap: var(--space-xs); justify-items: start; font-size: var(--text-lg); font-weight: 700; line-height: 1.4; }
+.visit__rows dd a:not(.link) { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.visit__rows dd a:not(.link):hover { text-decoration: underline; }
+.visit .lead { margin-top: var(--space-md); }
+.visit__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.visit .btn--ghost { color: var(--text-primary); }
+.visit .btn--ghost:hover { background: var(--text-primary); border-color: var(--text-primary); color: var(--text-inverse); }
+
+/* ---------- call to action ---------- */
+.cta { background: var(--accent-tomato); color: var(--brand-primary); padding-block: clamp(56px, 7vw, 104px); }
+.cta__inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-xl); }
+.cta h2 { max-width: 16ch; }
+.cta p { margin-top: var(--space-sm); font-size: var(--text-lg); max-width: 40ch; }
+
+/* ---------- footer ---------- */
+.foot { padding-block: clamp(56px, 6vw, 88px) var(--space-xl); }
+.foot__grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr); gap: var(--gap); padding-bottom: var(--space-2xl); border-bottom: 1px solid var(--brand-primary-line); }
+.foot .brand { font-size: 1.5rem; }
+.foot .brand__mark { width: 56px; height: 44px; }
+.foot__about { margin-top: var(--space-md); max-width: 34ch; color: var(--text-inverse-2); }
+.foot h3 { margin-bottom: var(--space-md); color: var(--accent-gold); font-size: var(--text-base); font-weight: 700; letter-spacing: 0; }
+.foot__grid li a { display: inline-flex; align-items: center; min-height: 44px; }
+.foot__grid a:not(.brand) { color: var(--text-inverse-2); text-decoration: none; transition: color var(--dur-fast) var(--ease); }
+.foot__grid a:not(.brand):hover { color: var(--text-inverse); text-decoration: underline; }
+.foot address { font-style: normal; color: var(--text-inverse-2); }
+.foot__legal { display: grid; gap: var(--space-xs); padding-top: var(--space-lg); color: var(--text-inverse-2); font-size: var(--text-sm); }
+.foot__legal a { color: inherit; }
+
+/* ---------- one reveal ---------- */
+.js [data-reveal] { transition: opacity var(--dur-reveal) var(--ease), transform var(--dur-reveal) var(--ease); transition-delay: calc(var(--i, 0) * 70ms); }
+.js [data-reveal]:not(.is-in) { opacity: 0; transform: translateY(18px); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 64rem) {
+  .sig__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dish--lead { grid-row: auto; grid-column: span 2; }
+  .dish--lead .ph { aspect-ratio: 16 / 9; min-height: 0; }
+  .dish--wide { grid-column: span 2; }
+  .mgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  /* three columns: 13 + two wide cards = 15, 7 + two wide = 9 */
+  .panel[data-n="13"] .is-lead { grid-row: auto; }
+  .panel[data-n="13"] .is-tail, .panel[data-n="7"] .is-tail { grid-column: span 2; }
+  .panel[data-n="13"] .is-tail .mcard__ph, .panel[data-n="7"] .is-tail .mcard__ph { aspect-ratio: auto; flex: 1 1 auto; min-height: 160px; }
+  .panel[data-n="13"] .is-lead .mcard__name { font-size: var(--text-md); }
+  .head--split { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 52rem) {
+  :root { --nav-h: 64px; }
+  .nav__toggle { display: inline-flex; align-items: center; }
+  .nav__links { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; padding: var(--space-sm) var(--gutter) var(--space-lg); background: var(--brand-primary); border-top: 1px solid var(--brand-primary-line); }
+  .js .nav__links:not(.is-open) { display: none; }
+  .nav__links a:not(.btn) { min-height: 52px; padding: 0; border-radius: 0; font-size: var(--text-lg); }
+  .nav__links a:not(.btn):hover { background: transparent; }
+  .nav__links .btn { margin: var(--space-sm) 0 0; min-height: 52px; }
+  .hero__grid, .visit__grid, .cta__inner { grid-template-columns: minmax(0, 1fr); }
+  .story__grid { gap: var(--space-xl); align-items: start; }
+  .hero { min-height: 0; padding-block: var(--space-lg) var(--space-2xl); }
+  .hero__grid { gap: var(--space-lg); }
+  .hero__art { order: -1; max-width: 560px; width: 100%; margin-inline: auto; }
+  .hero__bird { width: 34%; margin-right: 0; margin-bottom: 2%; }
+  .highs { grid-template-columns: minmax(0, 1fr); }
+  .high { display: grid; grid-template-columns: 44px minmax(0, 1fr); column-gap: var(--space-md); padding: var(--space-lg); }
+  .high__glyph { grid-row: span 2; width: 44px; height: 32px; margin: var(--space-2xs) 0 0; }
+  .story .ph { aspect-ratio: 3 / 4; }
+}
+@media (max-width: 40rem) {
+  .head { margin-bottom: var(--space-lg); }
+  .head--split { gap: var(--space-sm); }
+  .lead { font-size: var(--text-md); }
+
+  /* hero: the bowl first, then one tight text block, two equal buttons */
+  .hero__bowl { aspect-ratio: 16 / 11; }
+  .hero h1 { font-size: clamp(2.5rem, 11vw, 3rem); }
+  .hero__lead { margin-top: var(--space-md); font-size: var(--text-md); }
+  .hero__actions { margin-top: var(--space-lg); }
+  .hero__actions .btn { flex: 1 1 0; padding-inline: var(--space-md); }
+
+  .highs { gap: var(--space-sm); }
+
+  /* recommendations: one row that scrolls sideways, the next card peeking in */
+  .sig__grid { display: flex; gap: var(--space-sm); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); padding-bottom: var(--space-2xs); }
+  .sig__grid::-webkit-scrollbar { display: none; }
+  .sig__grid:focus-visible { outline-offset: -3px; }
+  .dish, .dish--lead, .dish--wide { flex: 0 0 82%; flex-direction: column; scroll-snap-align: start; }
+  .dish .ph, .dish--lead .ph, .dish--wide .ph { flex: none; aspect-ratio: 4 / 3; min-height: 0; }
+  .dish__body { padding: var(--space-md) var(--space-md) var(--space-lg); }
+  .dish--lead h3 { font-size: var(--text-title); }
+  .js .sig__grid [data-reveal]:not(.is-in) { opacity: 1; transform: none; }
+
+  /* menu: the tab row runs edge to edge, two photo cards a row */
+  .tabs { margin-inline: calc(-1 * var(--gutter)); margin-bottom: var(--space-xl); padding-block: var(--space-xs); }
+  .tabs__list { padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); }
+  .tab { min-height: 48px; gap: var(--space-xs); padding-right: var(--space-md); font-size: var(--text-sm); }
+  .tab img { width: 38px; height: 38px; }
+    .mgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--space-sm); }
+  /* two columns: the first card takes a full row, 13 + 1 = 14, 7 + 1 = 8 */
+  .panel[data-n="13"] .is-tail, .panel[data-n="7"] .is-tail { grid-column: auto; }
+  .panel[data-n="13"] .is-tail .mcard__ph, .panel[data-n="7"] .is-tail .mcard__ph { aspect-ratio: 1 / 1; flex: none; min-height: 0; }
+  .panel[data-n="13"] .is-lead .mcard__ph, .panel[data-n="7"] .is-lead .mcard__ph { aspect-ratio: 16 / 10; flex: none; min-height: 0; }
+  .mcard { gap: var(--space-xs); }
+  .mcard__ph { border-radius: var(--radius-img); }
+  .mcard__name { font-size: var(--text-base); }
+  .mcard__badge { top: var(--space-xs); right: var(--space-xs); }
+  .mcard 
+  .story__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); }
+  .story .ph { aspect-ratio: 4 / 3; }
+  .regions li { padding: var(--space-sm) var(--space-md); }
+
+  .visit__actions { margin-top: var(--space-lg); }
+  .visit__actions .btn { flex: 1 1 100%; }
+  .visit__rows > div { grid-template-columns: minmax(0, 1fr); gap: 0; padding-block: var(--space-md); }
+
+  .cta__inner { gap: var(--space-lg); }
+  .cta .btn { width: 100%; }
+
+  .foot__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding-bottom: var(--space-xl); }
+  .foot__grid > :first-child { grid-column: span 2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  .js [data-reveal]:not(.is-in) { opacity: 1; transform: none; }
+  .dish:hover .ph > img, .mcard:hover .mcard__ph > img { transform: none; }
+  .is-tabbed .panel:not([hidden]) { animation: none; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Langsung ke isi</a>
+
+  <svg width="0" height="0" class="visually-hidden" aria-hidden="true" focusable="false">
+    <symbol id="mark" viewBox="150 90 744 590">
+      <path class="mark-bowl" d="M165 400 A263 263 0 0 0 691 400 Z"/>
+      <path class="mark-head" d="M457 362 H693 V113 A260 260 0 0 0 457 158 Z"/>
+      <path class="mark-beak" d="M693 362 H878 A260 260 0 0 0 693 113 Z"/>
+      <circle class="mark-eye" cx="380" cy="218" r="17"/>
+    </symbol>
+  </svg>
+
+  <header class="nav" data-nav>
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Pong Sade, ke atas halaman">
+        <svg class="brand__mark" aria-hidden="true" focusable="false"><use href="#mark"/></svg>
+        <span>Pong Sade</span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>Navigasi</button>
+      <nav aria-label="Utama" class="nav__links" id="nav-links">
+        <a href="#rekomendasi">Rekomendasi</a>
+        <a href="#menu">Daftar menu</a>
+        <a href="#cerita">Cerita</a>
+        <a href="#lokasi">Lokasi</a>
+        <a class="btn" href="#menu">Lihat Menu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero dark" id="top" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <span class="label">Rumah makan khas Indonesia di Kalideres</span>
+          <h1 id="hero-title">Like a party in your mouth</h1>
+          <p class="hero__lead">Cita rasa asli Indonesia dari bahan segar, dari tempong sampai wedang uwuh.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#menu">Lihat Menu</a>
+            <a class="btn btn--ghost" href="#lokasi">Lokasi Kami</a>
+          </div>
+        </div>
+        <div class="hero__art">
+          <svg class="hero__bird" viewBox="355 100 530 265" aria-hidden="true" focusable="false">
+            <path class="mark-head" d="M457 362 H693 V113 A260 260 0 0 0 457 158 Z"/>
+            <path class="mark-beak" d="M693 362 H878 A260 260 0 0 0 693 113 Z"/>
+            <circle class="mark-eye" cx="380" cy="218" r="17"/>
+          </svg>
+          <figure class="ph hero__bowl" data-foto="hero">
+            <img src="assets/img/contoh/nasi-tempong-cobek-1200.jpg"
+                 srcset="assets/img/contoh/nasi-tempong-cobek-1200.jpg 1200w, assets/img/contoh/nasi-tempong-cobek-2400.jpg 2400w"
+                 sizes="(min-width: 60rem) 46vw, 92vw" width="2400" height="1820" fetchpriority="high"
+                 alt="nasi tempong di piring oranye: nasi putih, ikan goreng, lalapan dan sambal di cobek hitam">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="section" aria-labelledby="highs-title">
+      <div class="container">
+        <div class="head">
+          <span class="label">Kenapa Pong Sade</span>
+          <h2 id="highs-title">Makan enak, tempatnya juga enak</h2>
+        </div>
+        <ul class="highs">
+          <li class="high" data-reveal style="--i: 0">
+            <svg class="high__glyph" viewBox="0 0 56 40" aria-hidden="true" focusable="false"><path class="glyph-orange" d="M4 36 H30 V4 A30 30 0 0 0 4 10 Z"/><path class="glyph-gold" d="M30 36 H52 A30 30 0 0 0 30 4 Z"/></svg>
+            <h3>Ramah dan cepat</h3>
+            <p>Pelayanan yang ramah, pesanan yang cepat datang.</p>
+          </li>
+          <li class="high" data-reveal style="--i: 1">
+            <svg class="high__glyph" viewBox="0 0 56 40" aria-hidden="true" focusable="false"><path class="glyph-ink" d="M2 8 A26 26 0 0 0 54 8 Z"/><circle class="glyph-orange" cx="28" cy="8" r="5"/></svg>
+            <h3>Hijau dan asri</h3>
+            <p>Tanaman hijau di area luar, suasana hangat dan modern di dalam.</p>
+          </li>
+          <li class="high" data-reveal style="--i: 2">
+            <svg class="high__glyph" viewBox="0 0 56 40" aria-hidden="true" focusable="false"><path class="glyph-ink" d="M2 20 A13 13 0 0 0 28 20 Z"/><path class="glyph-orange" d="M28 20 A13 13 0 0 0 54 20 Z"/><path class="glyph-gold" d="M15 20 A13 13 0 0 1 41 20 Z" transform="translate(0 -2)"/></svg>
+            <h3>Untuk keluarga dan rekan kerja</h3>
+            <p>Cocok untuk makan bersama keluarga maupun pertemuan bisnis.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Signature -->
+    <section class="section sig" id="rekomendasi" aria-labelledby="sig-title">
+      <div class="container">
+        <div class="head head--split">
+          <div>
+            <span class="label">Rekomendasi dapur</span>
+            <h2 id="sig-title">Mulai dari nasi tempong</h2>
+          </div>
+          <p class="lead">Empat piring pilihan Pong Sade untuk kunjungan pertama, dari Banjar sampai Bali.</p>
+        </div>
+        <div class="sig__grid" role="region" aria-label="Rekomendasi dapur, geser ke samping di layar kecil" tabindex="0">
+          <article class="dish dish--lead" data-reveal style="--i: 0">
+            <figure class="ph" data-foto="nasi-tempong-ayam">
+              <img src="assets/img/contoh/nasi-tempong-1200.jpg" srcset="assets/img/contoh/nasi-tempong-640.jpg 640w, assets/img/contoh/nasi-tempong-1200.jpg 1200w" sizes="(min-width: 64rem) 38vw, (min-width: 40rem) 92vw, 100vw" width="1200" height="861" loading="lazy" decoding="async"
+                   alt="nasi tempong: nasi putih, ikan goreng, tempe, lalapan dan sambal di cobek">
+            </figure>
+            <div class="dish__body">
+              <div class="dish__meta"><span class="badge">Rekomendasi</span></div>
+              <h3>Nasi Tempong Ayam</h3>
+              <p>Juga tersedia dengan udang goreng, ikan goreng, ikan nila goreng, atau telur dadar.</p>
+            </div>
+          </article>
+          <article class="dish" data-reveal style="--i: 1">
+            <figure class="ph" data-foto="mie-ayam-wonogiri">
+              <img src="assets/img/contoh/mie-ayam-640.jpg" srcset="assets/img/contoh/mie-ayam-640.jpg 640w, assets/img/contoh/mie-ayam-1200.jpg 1200w" sizes="(min-width: 64rem) 28vw, (min-width: 40rem) 46vw, 100vw" width="1200" height="900" loading="lazy" decoding="async"
+                   alt="mie ayam dalam mangkuk putih dengan topping ayam kecap">
+            </figure>
+            <div class="dish__body">
+              <div class="dish__meta"><span class="badge">Rekomendasi</span></div>
+              <h3>Mie Ayam Wonogiri</h3>
+              <p>Di daftar menu: Mie Ayam Bakso dan Mie Ayam Biasa.</p>
+            </div>
+          </article>
+          <article class="dish" data-reveal style="--i: 2">
+            <figure class="ph" data-foto="nasi-kuning-banjar">
+              <img src="assets/img/contoh/nasi-kuning-banjar-640.jpg" srcset="assets/img/contoh/nasi-kuning-banjar-640.jpg 640w, assets/img/contoh/nasi-kuning-banjar-1200.jpg 1200w" sizes="(min-width: 64rem) 28vw, (min-width: 40rem) 46vw, 100vw" width="1200" height="808" loading="lazy" decoding="async"
+                   alt="nasi kuning Banjar dengan lauk bersaus merah di piring putih">
+            </figure>
+            <div class="dish__body">
+              <div class="dish__meta"><span class="badge">Rekomendasi</span></div>
+              <h3>Nasi Kuning Banjar Komplit</h3>
+              <p>Nasi kuning khas Banjar dalam porsi komplit.</p>
+            </div>
+          </article>
+          <article class="dish dish--wide" data-reveal style="--i: 3">
+            <figure class="ph" data-foto="nasi-ayam-bali">
+              <img src="assets/img/contoh/ayam-sambal-bali-640.jpg" srcset="assets/img/contoh/ayam-sambal-bali-640.jpg 640w, assets/img/contoh/ayam-sambal-bali-1200.jpg 1200w" sizes="(min-width: 64rem) 30vw, (min-width: 40rem) 48vw, 100vw" width="1200" height="800" loading="lazy" decoding="async"
+                   alt="ayam goreng dengan sambal khas Bali, lalapan dan nasi di atas daun pisang">
+            </figure>
+            <div class="dish__body">
+              <div class="dish__meta"><span class="badge">Rekomendasi</span></div>
+              <h3>Nasi Ayam Bali Sambal Embe</h3>
+              <p>Nasi ayam ala Bali dengan sambal embe.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full menu -->
+    <section class="section dark" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="head head--split">
+          <h2 id="menu-title">Semua menu Pong Sade</h2>
+          <p class="lead">Empat kategori, dari nasi tempong sampai wedang uwuh. Pilih kategori untuk melihat fotonya.</p>
+        </div>
+
+        <span class="tabs__anchor" aria-hidden="true" data-tabs-anchor></span>
+        <div class="tabs" data-tabs>
+          <div class="tabs__list" role="tablist" aria-label="Kategori menu">
+            <a class="tab" href="#kat-utama" role="tab" id="tab-utama" aria-controls="kat-utama" aria-selected="true"><img src="assets/img/menu/nasi-tempong-ikan-goreng.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span>Menu utama</span> <span class="count">12</span></a>
+            <a class="tab" href="#kat-tambahan" role="tab" id="tab-tambahan" aria-controls="kat-tambahan" aria-selected="false"><img src="assets/img/menu/sambal-tempong.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span>Tambahan</span> <span class="count">13</span></a>
+            <a class="tab" href="#kat-dessert" role="tab" id="tab-dessert" aria-controls="kat-dessert" aria-selected="false"><img src="assets/img/menu/es-pisang-ijo.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span>Dessert</span> <span class="count">7</span></a>
+            <a class="tab" href="#kat-minuman" role="tab" id="tab-minuman" aria-controls="kat-minuman" aria-selected="false"><img src="assets/img/menu/es-kopi-susu-gula-aren.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span>Aneka minuman</span> <span class="count">7</span></a>
+          </div>
+        </div>
+
+        <section class="panel" role="tabpanel" id="kat-utama" aria-labelledby="tab-utama" data-n="12">
+          <ul class="mgrid">
+              <li class="mcard is-lead"><figure class="ph mcard__ph" data-menu="nasi-tempong-ayam"><img src="assets/img/menu/nasi-tempong-ayam.jpg" alt="Ayam goreng, nasi, sambal dan lalapan di atas daun pisang" loading="lazy" decoding="async"><span class="badge mcard__badge">Rekomendasi</span></figure><h3 class="mcard__name">Nasi Tempong Ayam</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="nasi-tempong-udang-goreng"><img src="assets/img/menu/nasi-tempong-udang-goreng.jpg" alt="Udang goreng tepung yang renyah" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Nasi Tempong Udang Goreng</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="nasi-tempong-ikan-goreng"><img src="assets/img/menu/nasi-tempong-ikan-goreng.jpg" alt="Nasi, ikan goreng, lalapan dan sambal di cobek, di piring oranye" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Nasi Tempong Ikan Goreng</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="nasi-tempong-ikan-nila-goreng"><img src="assets/img/menu/nasi-tempong-ikan-nila-goreng.jpg" alt="Ikan goreng utuh bertumpuk di piring" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Nasi Tempong Ikan Nila Goreng</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="nasi-tempong-telur-dadar"><img src="assets/img/menu/nasi-tempong-telur-dadar.jpg" alt="Nasi dengan telur dadar tebal dan lauk bersambal" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Nasi Tempong Telur Dadar</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="nasi-kuning-banjar-komplit"><img src="assets/img/menu/nasi-kuning-banjar-komplit.jpg" alt="Nasi kuning dengan lauk bersaus merah di piring putih" loading="lazy" decoding="async"><span class="badge mcard__badge">Rekomendasi</span></figure><h3 class="mcard__name">Nasi Kuning Banjar Komplit</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="gado-gado-komplit"><img src="assets/img/menu/gado-gado-komplit.jpg" alt="Gado-gado dengan kerupuk, telur rebus dan bumbu kacang" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Gado-gado Komplit</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="nasi-pecel-sayur"><img src="assets/img/menu/nasi-pecel-sayur.jpg" alt="Nasi pecel dengan sayur, bumbu kacang dan rempeyek" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Nasi Pecel Sayur</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="nasi-uduk-daging-suwir"><img src="assets/img/menu/nasi-uduk-daging-suwir.jpg" alt="Nasi uduk dengan lauk dalam kotak" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Nasi Uduk Daging Suwir</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="nasi-ayam-bali-sambal-embe"><img src="assets/img/menu/nasi-ayam-bali-sambal-embe.jpg" alt="Ayam goreng dengan sambal khas Bali, lalapan dan nasi di atas daun pisang" loading="lazy" decoding="async"><span class="badge mcard__badge">Rekomendasi</span></figure><h3 class="mcard__name">Nasi Ayam Bali Sambal Embe</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="mie-ayam-bakso"><img src="assets/img/menu/mie-ayam-bakso.jpg" alt="Mie ayam dengan bakso dan pangsit dalam mangkuk" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Mie Ayam Bakso</h3></li>
+              <li class="mcard is-tail"><figure class="ph mcard__ph" data-menu="mie-ayam-biasa"><img src="assets/img/menu/mie-ayam-biasa.jpg" alt="Mie ayam dengan topping ayam kecap dalam mangkuk putih" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Mie Ayam Biasa</h3></li>
+          </ul>
+        </section>
+        <section class="panel" role="tabpanel" id="kat-tambahan" aria-labelledby="tab-tambahan" data-n="13">
+          <ul class="mgrid">
+              <li class="mcard is-lead"><figure class="ph mcard__ph" data-menu="sambal-tempong"><img src="assets/img/menu/sambal-tempong.jpg" alt="Sambal tomat dan cabai segar di atas ikan" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Sambal Tempong</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="sambal-belawa"><img src="assets/img/menu/sambal-belawa.jpg" alt="Sambal cabai di cobek batu dengan jeruk limau" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Sambal Belawa</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="sambal-goreng-hati-ayam"><img src="assets/img/menu/sambal-goreng-hati-ayam.jpg" alt="Potongan hati dan cabai merah dalam sambal goreng" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Sambal Goreng Hati Ayam</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="sambal-penyet"><img src="assets/img/menu/sambal-penyet.jpg" alt="Lauk goreng dengan sambal penyet dan lalapan di atas daun pisang" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Sambal Penyet</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="nasi-kuning"><img src="assets/img/menu/nasi-kuning.jpg" alt="Nasi kuning dengan telur rebus dan sambal" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Nasi Kuning</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="nasi-putih"><img src="assets/img/menu/nasi-putih.jpg" alt="Semangkuk nasi putih" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Nasi Putih</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="kacang-merah"><img src="assets/img/menu/kacang-merah.jpg" alt="Kacang merah utuh" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Kacang Merah</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="udang-goreng"><img src="assets/img/menu/udang-goreng.jpg" alt="Udang goreng renyah bertumpuk" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Udang Goreng</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="tahu-baso"><img src="assets/img/menu/tahu-baso.jpg" alt="Tahu baso di atas daun pisang dengan sambal" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Tahu Baso</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="telur-dadar"><img src="assets/img/menu/telur-dadar.jpg" alt="Telur dadar di piring" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Telur Dadar</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="pangsit-rebus"><img src="assets/img/menu/pangsit-rebus.jpg" alt="Pangsit rebus dalam kuah bening" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Pangsit Rebus</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="pangsit-goreng"><img src="assets/img/menu/pangsit-goreng.jpg" alt="Pangsit goreng renyah dengan saus sambal" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Pangsit Goreng</h3></li>
+              <li class="mcard is-tail"><figure class="ph mcard__ph" data-menu="jagung-bakar-sambal-songkit"><img src="assets/img/menu/jagung-bakar-sambal-songkit.jpg" alt="Jagung bakar di atas bara" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Jagung Bakar Sambal Songkit</h3></li>
+          </ul>
+        </section>
+        <section class="panel" role="tabpanel" id="kat-dessert" aria-labelledby="tab-dessert" data-n="7">
+          <ul class="mgrid">
+              <li class="mcard is-lead"><figure class="ph mcard__ph" data-menu="es-pisang-ijo"><img src="assets/img/menu/es-pisang-ijo.jpg" alt="Es pisang ijo dengan sirup merah dalam mangkuk hijau" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Es Pisang Ijo</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="kolak-pisang"><img src="assets/img/menu/kolak-pisang.jpg" alt="Kolak pisang dalam kuah santan" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Kolak Pisang</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="bubur-kacang-hijau-kacang-merah"><img src="assets/img/menu/bubur-kacang-hijau-kacang-merah.jpg" alt="Bubur kacang dalam mangkuk biru" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Bubur Kacang Hijau + Kacang Merah</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="kacang-hijau-original"><img src="assets/img/menu/kacang-hijau-original.jpg" alt="Bubur kacang hijau dengan santan dan daun pandan" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Kacang Hijau Original</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="bakso-goreng"><img src="assets/img/menu/bakso-goreng.jpg" alt="Bakso yang sedang digoreng di wajan" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Bakso Goreng</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="mantau-panggang"><img src="assets/img/menu/mantau-panggang.jpg" alt="Roti mantau keemasan" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Mantau Panggang</h3></li>
+              <li class="mcard is-tail"><figure class="ph mcard__ph" data-menu="jagung-bakar-sambal-songkit-2"><img src="assets/img/menu/jagung-bakar-sambal-songkit-2.jpg" alt="Jagung bakar di tepi sungai" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Jagung Bakar Sambal Songkit</h3></li>
+          </ul>
+        </section>
+        <section class="panel" role="tabpanel" id="kat-minuman" aria-labelledby="tab-minuman" data-n="7">
+          <ul class="mgrid">
+              <li class="mcard is-lead"><figure class="ph mcard__ph" data-menu="es-kopi-susu-gula-aren"><img src="assets/img/menu/es-kopi-susu-gula-aren.jpg" alt="Es kopi susu dalam gelas plastik" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Es Kopi Susu Gula Aren</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="es-teh"><img src="assets/img/menu/es-teh.jpg" alt="Es teh dalam gelas plastik" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Es Teh</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="es-cendol"><img src="assets/img/menu/es-cendol.jpg" alt="Es cendol dengan santan dalam gelas berkaki" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Es Cendol</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="es-tebu-original"><img src="assets/img/menu/es-tebu-original.jpg" alt="Botol-botol air tebu" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Es Tebu Original</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="es-jeruk-limo"><img src="assets/img/menu/es-jeruk-limo.jpg" alt="Es jeruk dalam gelas plastik" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Es Jeruk Limo</h3></li>
+              <li class="mcard"><figure class="ph mcard__ph" data-menu="es-jeruk-songkit"><img src="assets/img/menu/es-jeruk-songkit.jpg" alt="Es jeruk dalam gelas" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Es Jeruk Songkit</h3></li>
+              <li class="mcard is-tail"><figure class="ph mcard__ph" data-menu="wedang-uwuh"><img src="assets/img/menu/wedang-uwuh.jpg" alt="Wedang uwuh dalam gelas tinggi dengan rempah di sekelilingnya" loading="lazy" decoding="async"></figure><h3 class="mcard__name">Wedang Uwuh</h3></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section class="section story" id="cerita" aria-labelledby="story-title">
+      <div class="container story__grid">
+        <figure class="ph" data-foto="cerita">
+          <img src="assets/img/contoh/bahan-wedang-uwuh-800.jpg" srcset="assets/img/contoh/bahan-wedang-uwuh-800.jpg 800w, assets/img/contoh/bahan-wedang-uwuh-1600.jpg 1600w" sizes="(min-width: 52rem) 46vw, 100vw" width="1600" height="1600" loading="lazy" decoding="async"
+               alt="bahan wedang uwuh: jahe, serai, kayu secang, cengkih dan gula batu di atas talenan">
+        </figure>
+        <div class="story__text">
+          <div>
+            <span class="label">Cerita Pong Sade</span>
+            <h2 id="story-title">Nusantara di satu meja</h2>
+          </div>
+          <p class="lead">Pong Sade mengedepankan cita rasa asli Indonesia dengan bahan-bahan segar. Menunya membawa rasa dari banyak daerah:</p>
+          <ul class="regions">
+            <li data-reveal style="--i: 0"><strong>Banjar</strong><span>Nasi Kuning Banjar Komplit</span></li>
+            <li data-reveal style="--i: 1"><strong>Wonogiri</strong><span>Mie Ayam Wonogiri</span></li>
+            <li data-reveal style="--i: 2"><strong>Bali</strong><span>Nasi Ayam Bali Sambal Embe</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section visit" id="lokasi" aria-labelledby="visit-title">
+      <div class="container visit__grid">
+        <div>
+          <span class="label">Lokasi dan kontak</span>
+          <h2 id="visit-title">Mampir ke Kalideres</h2>
+          <p class="lead">Di Jalan Tampak Siring, Kalideres, Jakarta Barat.</p>
+          <div class="visit__actions">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Pong+Sade+Resto+Jalan+Tampak+Siring+Kalideres+Jakarta+Barat" target="_blank" rel="noopener">Buka Google Maps</a>
+            <a class="btn btn--ghost" href="tel:+622129029025">Telepon kami</a>
+          </div>
+        </div>
+        <dl class="visit__rows">
+          <div><dt>Alamat</dt><dd>Jl. Tampak Siring Blok KJI No. 7-8, Kalideres, Jakarta Barat</dd></div>
+          <div><dt>Telepon</dt><dd><a href="tel:+622129029025">(021) 29029025</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/pong.sade_kalideres.idn/" target="_blank" rel="noopener">@pong.sade_kalideres.idn</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container cta__inner">
+        <div>
+          <h2 id="cta-title">Lapar? Kami tunggu di Kalideres.</h2>
+          <p>Ada pertanyaan soal menu? Telepon kami sebelum datang.</p>
+        </div>
+        <a class="btn btn--dark" href="tel:+622129029025">Hubungi Kami</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot dark">
+    <div class="container">
+      <div class="foot__grid">
+        <div>
+          <a class="brand" href="#top" aria-label="Pong Sade, ke atas halaman">
+            <svg class="brand__mark" aria-hidden="true" focusable="false"><use href="#mark"/></svg>
+            <span>Pong Sade</span>
+          </a>
+          <p class="foot__about">Rumah makan khas Indonesia di Kalideres, Jakarta Barat.</p>
+        </div>
+        <div>
+          <h3>Jelajahi</h3>
+          <ul>
+            <li><a href="#rekomendasi">Rekomendasi</a></li>
+            <li><a href="#menu">Daftar menu</a></li>
+            <li><a href="#cerita">Cerita</a></li>
+            <li><a href="#lokasi">Lokasi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Kunjungi</h3>
+          <address>Jl. Tampak Siring Blok KJI No. 7-8, Kalideres, Jakarta Barat</address>
+          <ul style="margin-top: var(--space-xs)">
+            <li><a href="tel:+622129029025">(021) 29029025</a></li>
+            <li><a href="https://www.instagram.com/pong.sade_kalideres.idn/" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot__legal">
+        <p>Pong Sade Kalideres. Diperbarui Desember 2026.</p>
+        <p data-credits>Foto dari Wikimedia Commons, sementara menunggu foto Pong Sade sendiri. Abdul Hanif Arromy (CC BY 4.0): <a href="https://commons.wikimedia.org/wiki/File:Ikan_Nila_Goreng_102529.jpg">Ikan Nila Goreng 102529</a>; Adilarmaya (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Ayam_penyet_sambal_pecak.jpg">Ayam penyet sambal pecak</a>; Aqilla Rahmi (CC BY 4.0): <a href="https://commons.wikimedia.org/wiki/File:Es_Kacang_Merah_Khas_Palembang.jpg">Es Kacang Merah Khas Palembang</a>; Astari28 (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Nasi_Ayam_Penyet_2.jpg">Nasi Ayam Penyet 2</a>; Astari28 (CC BY 4.0): <a href="https://commons.wikimedia.org/wiki/File:Ikan_siram_sambal_pelengkap_nasi_tempong.jpg">Ikan siram sambal pelengkap nasi tempong</a>; Biser Todorov (CC BY 4.0): <a href="https://commons.wikimedia.org/wiki/File:Fried_homemade_meatballs.jpg">Fried homemade meatballs</a>; Cendy00 (CC BY 4.0): <a href="https://commons.wikimedia.org/wiki/File:Es_teh_manis.jpg">Es teh manis</a>; Douglas Perkins (CC0): <a href="https://commons.wikimedia.org/wiki/File:A_bowl_of_rice.jpg">A bowl of rice</a>; Dulily (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Mie_Ayam_Ekstra_Telur_Bakso.jpg">Mie Ayam Ekstra Telur Bakso</a>; en:user:Nurhafizah - Nurhafizah Abdullah (CC BY-SA 3.0): <a href="https://commons.wikimedia.org/wiki/File:Kolak_Pisang.jpg">Kolak Pisang</a>; fitri agung, Indonesia (CC BY 2.0): <a href="https://commons.wikimedia.org/wiki/File:Sambal_Goreng_Ati.jpg">Sambal Goreng Ati</a>; Grandmaster Huon (CC0): <a href="https://commons.wikimedia.org/wiki/File:Glass_of_orange_juice_with_ice.jpeg">Glass of orange juice with ice</a>; Gunawan Kartapranata (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Nasi_tempong_ikan_goreng_2.jpg">Nasi tempong ikan goreng 2</a>, <a href="https://commons.wikimedia.org/wiki/File:Nasi_tempong_ikan_goreng_1.jpg">Nasi tempong ikan goreng 1</a>, <a href="https://commons.wikimedia.org/wiki/File:Nasi_tempong_ikan_goreng_3.jpg">Nasi tempong ikan goreng 3</a>; Gunawan Kartapranata (CC BY-SA 3.0): <a href="https://commons.wikimedia.org/wiki/File:Nasi_Uduk_Box.jpg">Nasi Uduk Box</a>, <a href="https://commons.wikimedia.org/wiki/File:Pangsit_Goreng_GM.jpg">Pangsit Goreng GM</a>; Happywu (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Es_Kopi_Susu_Gula_Aren.jpg">Es Kopi Susu Gula Aren</a>, <a href="https://commons.wikimedia.org/wiki/File:Es_jeruk_peras.jpg">Es jeruk peras</a>; Indonesiagood (CC BY 4.0): <a href="https://commons.wikimedia.org/wiki/File:Es_Pisang_Ijo..._Nikmaaattt.jpg">Es Pisang Ijo... Nikmaaattt</a>; Irfanpule (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Nasi_Padang_Rendang_Telur.jpg">Nasi Padang Rendang Telur</a>; Irhanz (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Tahu_bakso.jpg">Tahu bakso</a>, <a href="https://commons.wikimedia.org/wiki/File:Bubur_kacang_Hijau.jpg">Bubur kacang Hijau</a>; Khumairoh27 (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Komposisi_wedang_uwuh.jpg">Komposisi wedang uwuh</a>; Kresnanta (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Ayam_Goreng_Sambal_Matah.jpg">Ayam Goreng Sambal Matah</a>; M Joko Apriyo Putro (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Wedang_Uwuh_Jawa.jpg">Wedang Uwuh Jawa</a>; Midori (CC BY 3.0): <a href="https://commons.wikimedia.org/wiki/File:Gado-gado_in_Jakarta.JPG">Gado-gado in Jakarta</a>, <a href="https://commons.wikimedia.org/wiki/File:Pangsit_rebus_Grand_Kelinci.JPG">Pangsit rebus Grand Kelinci</a>, <a href="https://commons.wikimedia.org/wiki/File:Sambal_cobek.JPG">Sambal cobek</a>; Midori (CC BY-SA 3.0): <a href="https://commons.wikimedia.org/wiki/File:Bubur_kacang_hijau.JPG">Bubur kacang hijau</a>; Mtunnisa (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Jagung_Bakar_Pedas_Manis.jpg">Jagung Bakar Pedas Manis</a>; Muhranoff (CC0): <a href="https://commons.wikimedia.org/wiki/File:Mie_ayam_(Dumai).jpg">Mie ayam (Dumai)</a>; Onyaso (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Jagung_bakar_di_Jembatan_Siti_Nurbaya.jpg">Jagung bakar di Jembatan Siti Nurbaya</a>; Renee Comet (photographer) (Public domain): <a href="https://commons.wikimedia.org/wiki/File:FoodOmelete.jpg">FoodOmelete</a>; Sannidhishetty (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Mangalore_Buns_2026.jpg">Mangalore Buns 2026</a>; Sayhi2kojo (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Sugarcane_juice_Flavours.jpg">Sugarcane juice Flavours</a>; SpartacksCompatriot (CC BY-SA 3.0): <a href="https://commons.wikimedia.org/wiki/File:Crispy_deep-fried_prawn_of_Ulakan.JPG">Crispy deep-fried prawn of Ulakan</a>, <a href="https://commons.wikimedia.org/wiki/File:Ulakan_deep-fried_prawn.JPG">Ulakan deep-fried prawn</a>; Supardisahabu (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Nasi_Pecel_Surabaya.jpg">Nasi Pecel Surabaya</a>, <a href="https://commons.wikimedia.org/wiki/File:Nasi_Kuning_Telur.jpg">Nasi Kuning Telur</a>; Tim WikiPuluran, WikiBanua (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Nasi_Kuning_Banjar_001.jpg">Nasi Kuning Banjar 001</a>; TurquoiseGoose (CC BY-SA 4.0): <a href="https://commons.wikimedia.org/wiki/File:Es_cendol_-_Wajan.jpg">Es cendol - Wajan</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  // Pong Sade's own photos. Save each file in assets/img/ and write its path here.
+  // Example: hero: 'assets/img/nasi-tempong-ayam.jpg'
+  const FOTO_PONG_SADE = {
+    'hero': '',               // landscape 4:3, the dish centred: Nasi Tempong from above
+    'nasi-tempong-ayam': '',  // landscape 4:3
+    'mie-ayam-wonogiri': '',
+    'nasi-kuning-banjar': '',
+    'nasi-ayam-bali': '',
+    'cerita': '',             // square: the kitchen, the ingredients or the green front of the restaurant
+  };
+  for (const [key, src] of Object.entries(FOTO_PONG_SADE)) {
+    if (!src) continue;
+    document.querySelectorAll(`[data-foto="${key}"]`).forEach((fig) => {
+      const img = fig.querySelector('img');
+      img.removeAttribute('srcset');
+      img.src = src;
+    });
+  }
+
+  // Mobile navigation.
+  const toggle = document.querySelector('[data-nav-toggle]');
+  const links = document.getElementById('nav-links');
+  const setOpen = (open) => { toggle.setAttribute('aria-expanded', String(open)); links.classList.toggle('is-open', open); };
+  toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+  links.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setOpen(false); toggle.focus(); } });
+
+  // Menu tabs. Each tab is a link to its panel, so without script all four panels show in order.
+  const tabsRoot = document.querySelector('[data-tabs]');
+  if (tabsRoot) {
+    const tabs = [...tabsRoot.querySelectorAll('[role="tab"]')];
+    const panels = tabs.map((t) => document.getElementById(t.getAttribute('aria-controls')));
+    const anchor = document.querySelector('[data-tabs-anchor]');
+    const list = tabsRoot.querySelector('[role="tablist"]');
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.getElementById('menu').classList.add('is-tabbed');
+    panels.forEach((p) => { p.tabIndex = 0; });
+    const select = (i, { focus = false, scroll = false } = {}) => {
+      tabs.forEach((t, j) => { const on = i === j; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; panels[j].hidden = !on; });
+      list.scrollTo({ left: tabs[i].offsetLeft - list.offsetLeft - 16, behavior: calm ? 'auto' : 'smooth' });
+      if (focus) tabs[i].focus({ preventScroll: true });
+      if (scroll) {
+        // Past the top of the menu, bring the new panel's heading back into view under the sticky tabs.
+        const navH = document.querySelector('[data-nav]').offsetHeight;
+        const stuckAt = anchor.getBoundingClientRect().top + window.scrollY - navH;
+        if (window.scrollY > stuckAt) {
+          const top = panels[i].getBoundingClientRect().top + window.scrollY - navH - tabsRoot.offsetHeight - 24;
+          window.scrollTo({ top: Math.max(stuckAt, top), behavior: calm ? 'auto' : 'smooth' });
+        }
+      }
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', (e) => { e.preventDefault(); select(i, { scroll: true }); history.replaceState(null, '', t.hash); });
+      t.addEventListener('keydown', (e) => {
+        const k = e.key;
+        if (!['ArrowRight', 'ArrowLeft', 'Home', 'End'].includes(k)) return;
+        e.preventDefault();
+        const n = k === 'Home' ? 0 : k === 'End' ? tabs.length - 1 : (i + (k === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+        select(n, { focus: true, scroll: true });
+      });
+    });
+    const fromHash = tabs.findIndex((t) => t.hash === location.hash);
+    select(fromHash > -1 ? fromHash : 0);
+  }
+
+  // Dish photos: to use Pong Sade's own, replace assets/img/menu/<nama-menu>.jpg with a file of the same name.
+
+  // A hairline under the bar once the page moves.
+  const nav = document.querySelector('[data-nav]');
+  const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  if ('IntersectionObserver' in window) {
+    // One reveal: cards rise once as they arrive.
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
+  } else {
+    document.querySelectorAll('[data-reveal]').forEach((el) => el.classList.add('is-in'));
+  }
+  </script>
+</body>
+</html>

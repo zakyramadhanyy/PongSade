@@ -1,0 +1,33 @@
+[
+ {
+  "mode": "build",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Marquee Hero",
+  "theme": "brand (DESIGN.md, logo palette)",
+  "axes": "light/display-condensed/chromatic-yellow",
+  "hero": "Poster",
+  "nav": "banner over a retracting bar",
+  "footer": "letter close",
+  "imagery": "photographs, library 3 stand-ins in slots, natural",
+  "photos": [
+   "Bumbu dan Rempah - rempah.jpg",
+   "VitorJubini_MercadoDaVilaRubim_Vitoria_ES_(39182859020)_(square_crop).jpg",
+   "Restaurant room of Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg"
+  ],
+  "entry": "ef2c7b",
+  "fingerprint": "Marquee Hero/Poster/split-switcher-showcase-rows/letter close/full palette/condensed caps",
+  "sections": [
+   "hero",
+   "split",
+   "switcher",
+   "showcase",
+   "rows",
+   "footer"
+  ],
+  "signature": "the brand tagline at poster scale over the food with the logo bird; the dish photo cut as the logo bowl",
+  "waived": [],
+  "prompt": "Indonesian restaurant in Kalideres: menu, the room, getting there",
+  "date": "2026-12-03"
+ }
+]
